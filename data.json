@@ -25,6 +25,12 @@
       "title": "About",
       "slug": "about",
       "body": "# About us\n\nWe make plugins for Minecraft servers.\n\n- Easy to install\n- Free to use"
+    },
+    {
+      "title": "Test page",
+      "slug": "test-page",
+      "body": "Uhmm this is a test pathner",
+      "hide": false
     }
   ]
 }
