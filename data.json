@@ -2,7 +2,24 @@
   "title": "Capeys Stuff",
   "tagline": "Minecraft Plugins",
   "footer": "Made with ♥ for Minecraft servers",
-  "plugins": [],
+  "plugins": [
+    {
+      "icon": "files/1000014334.png",
+      "name": "Test",
+      "desc": "",
+      "ver": "Paper",
+      "mc": "1.21.11",
+      "tags": [
+        "Paper",
+        "Cheese",
+        "test"
+      ],
+      "url": "",
+      "link": "",
+      "long": "Smth",
+      "star": true
+    }
+  ],
   "pages": [
     {
       "title": "About",
