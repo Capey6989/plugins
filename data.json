@@ -2,21 +2,7 @@
   "title": "Capeys Stuff",
   "tagline": "Minecraft Plugins",
   "footer": "Made with ♥ for Minecraft servers",
-  "plugins": [
-    {
-      "icon": "🐵9",
-      "name": "Tewt",
-      "desc": "",
-      "ver": "Paper",
-      "mc": "1.21.11",
-      "tags": [
-        "Paper",
-        "Cheese",
-        "test"
-      ],
-      "url": ""
-    }
-  ],
+  "plugins": [],
   "pages": [
     {
       "title": "About",
