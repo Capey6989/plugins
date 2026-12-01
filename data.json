@@ -1,0 +1,23 @@
+{
+  "title": "Plugin Hub",
+  "tagline": "Free Minecraft plugins for your server.",
+  "footer": "Made with ♥ for Minecraft servers",
+  "plugins": [
+    {
+      "icon": "🏹",
+      "name": "Example Plugin",
+      "desc": "This is a sample plugin. Open the admin panel to edit or delete it and add your own.",
+      "ver": "1.0",
+      "mc": "1.21.11",
+      "tags": ["Fun", "Paper"],
+      "url": ""
+    }
+  ],
+  "pages": [
+    {
+      "title": "About",
+      "slug": "about",
+      "body": "# About us\n\nWe make plugins for Minecraft servers.\n\n- Easy to install\n- Free to use"
+    }
+  ]
+}
